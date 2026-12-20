@@ -1,0 +1,1 @@
+Fixed `sunpy.time.TimeRange.get_dates` returning dates one second early for ranges that cross a leap second.
